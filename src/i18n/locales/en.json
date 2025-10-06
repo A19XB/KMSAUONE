@@ -1,0 +1,172 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "close": "Close"
+  },
+  "navigation": {
+    "events": "Events",
+    "subjects": "Subjects",
+    "calendar": "Calendar",
+    "connect": "Connect",
+    "home": "Home",
+    "menu": "Menu"
+  },
+  "header": {
+    "title": "KMSAU",
+    "fullTitle": "Kuwait Medical Students in Al Faisal University - Riyadh"
+  },
+  "events": {
+    "title": "Upcoming Events",
+    "subtitle": "Stay updated with lectures, exams, workshops, and seminars",
+    "noEvents": "No upcoming events",
+    "eventDetails": "Event Details",
+    "types": {
+      "lecture": "Lecture",
+      "exam": "Exam",
+      "workshop": "Workshop",
+      "seminar": "Seminar"
+    },
+    "fields": {
+      "date": "Date",
+      "time": "Time",
+      "location": "Location",
+      "description": "Description"
+    }
+  },
+  "subjects": {
+    "title": "Medical Subjects",
+    "subtitle": "Organize your study materials by year and subject",
+    "selectYear": "Select Study Year",
+    "year": "Year {{year}}",
+    "credits": "{{count}} Credit",
+    "credits_plural": "{{count}} Credits",
+    "weeks": "{{count}} Week",
+    "weeks_plural": "{{count}} Weeks",
+    "studyResources": "Study Resources",
+    "lectureNotes": "Lecture Notes",
+    "textbookReferences": "Textbook References",
+    "examSchedule": "Exam Schedule",
+    "subjects": {
+      "histology": {
+        "name": "Histology",
+        "description": "Study of tissues and their structure"
+      },
+      "biochemistry": {
+        "name": "Biochemistry",
+        "description": "Chemical processes in living organisms"
+      },
+      "anatomy": {
+        "name": "Anatomy",
+        "description": "Structure of the human body"
+      },
+      "physiology": {
+        "name": "Physiology",
+        "description": "Functions of living systems"
+      },
+      "pharmacology": {
+        "name": "Pharmacology",
+        "description": "Drug actions and interactions"
+      },
+      "microbiology": {
+        "name": "Microbiology",
+        "description": "Study of microorganisms"
+      },
+      "genetics": {
+        "name": "Genetics",
+        "description": "Heredity and genetic variation"
+      },
+      "pathology": {
+        "name": "Pathology",
+        "description": "Disease mechanisms and diagnosis"
+      },
+      "mss": {
+        "name": "MSS",
+        "description": "Musculoskeletal System"
+      },
+      "rs": {
+        "name": "RS",
+        "description": "Respiratory System"
+      },
+      "hls": {
+        "name": "HLS",
+        "description": "Hematology and Lymphatic System"
+      },
+      "ugs": {
+        "name": "UGS",
+        "description": "Urogenital System"
+      },
+      "ns": {
+        "name": "NS",
+        "description": "Nervous System"
+      },
+      "cvs": {
+        "name": "CVS",
+        "description": "Cardiovascular System"
+      },
+      "es": {
+        "name": "ES",
+        "description": "Endocrine System"
+      },
+      "gi": {
+        "name": "GI",
+        "description": "Gastrointestinal System"
+      }
+    }
+  },
+  "calendar": {
+    "title": "University Calendar",
+    "subtitle": "Plan your academic schedule and important dates",
+    "academicCalendar": "Academic Calendar 2025-2026",
+    "quickDate": "Quick Date",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "today": "Today",
+    "months": {
+      "january": "January",
+      "february": "February",
+      "march": "March",
+      "april": "April",
+      "may": "May",
+      "june": "June",
+      "july": "July",
+      "august": "August",
+      "september": "September",
+      "october": "October",
+      "november": "November",
+      "december": "December"
+    },
+    "days": {
+      "sunday": "Sun",
+      "monday": "Mon",
+      "tuesday": "Tue",
+      "wednesday": "Wed",
+      "thursday": "Thu",
+      "friday": "Fri",
+      "saturday": "Sat"
+    }
+  },
+  "connect": {
+    "title": "Stay Connected",
+    "subtitle": "Connect with fellow students and get support",
+    "whatsappGroup": "WhatsApp Study Group",
+    "whatsappDescription": "Join our active study group for discussions, notes sharing, and peer support",
+    "joinGroup": "Join Group",
+    "emailSupport": "Email Support",
+    "emailDescription": "Contact academic support for official inquiries and assistance",
+    "sendEmail": "Send Email",
+    "instagram": "Instagram",
+    "instagramDescription": "Follow us for updates, student life, and behind-the-scenes content",
+    "followUs": "Follow Us"
+  },
+  "accessibility": {
+    "toggleMobileMenu": "Toggle mobile menu",
+    "quickAccessToEvents": "Quick access to events",
+    "quickAccessToWhatsApp": "Quick access to WhatsApp"
+  }
+}

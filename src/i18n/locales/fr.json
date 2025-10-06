@@ -1,0 +1,172 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher",
+    "close": "Fermer"
+  },
+  "navigation": {
+    "events": "Événements",
+    "subjects": "Matières",
+    "calendar": "Calendrier",
+    "connect": "Connexion",
+    "home": "Accueil",
+    "menu": "Menu"
+  },
+  "header": {
+    "title": "KMSAU",
+    "fullTitle": "Étudiants en Médecine Koweïtiens à l'Université Al Faisal - Riyad"
+  },
+  "events": {
+    "title": "Événements à venir",
+    "subtitle": "Restez informé des cours, examens, ateliers et séminaires",
+    "noEvents": "Aucun événement à venir",
+    "eventDetails": "Détails de l'événement",
+    "types": {
+      "lecture": "Cours",
+      "exam": "Examen",
+      "workshop": "Atelier",
+      "seminar": "Séminaire"
+    },
+    "fields": {
+      "date": "Date",
+      "time": "Heure",
+      "location": "Lieu",
+      "description": "Description"
+    }
+  },
+  "subjects": {
+    "title": "Matières médicales",
+    "subtitle": "Organisez vos supports d'étude par année et matière",
+    "selectYear": "Sélectionner l'année d'étude",
+    "year": "Année {{year}}",
+    "credits": "{{count}} Crédit",
+    "credits_plural": "{{count}} Crédits",
+    "weeks": "{{count}} Semaine",
+    "weeks_plural": "{{count}} Semaines",
+    "studyResources": "Ressources d'étude",
+    "lectureNotes": "Notes de cours",
+    "textbookReferences": "Références de manuels",
+    "examSchedule": "Calendrier des examens",
+    "subjects": {
+      "histology": {
+        "name": "Histologie",
+        "description": "Étude des tissus et de leur structure"
+      },
+      "biochemistry": {
+        "name": "Biochimie",
+        "description": "Processus chimiques dans les organismes vivants"
+      },
+      "anatomy": {
+        "name": "Anatomie",
+        "description": "Structure du corps humain"
+      },
+      "physiology": {
+        "name": "Physiologie",
+        "description": "Fonctions des systèmes vivants"
+      },
+      "pharmacology": {
+        "name": "Pharmacologie",
+        "description": "Actions et interactions des médicaments"
+      },
+      "microbiology": {
+        "name": "Microbiologie",
+        "description": "Étude des micro-organismes"
+      },
+      "genetics": {
+        "name": "Génétique",
+        "description": "Hérédité et variation génétique"
+      },
+      "pathology": {
+        "name": "Pathologie",
+        "description": "Mécanismes des maladies et diagnostic"
+      },
+      "mss": {
+        "name": "Système musculo-squelettique",
+        "description": "Système musculo-squelettique"
+      },
+      "rs": {
+        "name": "Système respiratoire",
+        "description": "Système respiratoire"
+      },
+      "hls": {
+        "name": "Hématologie et système lymphatique",
+        "description": "Hématologie et système lymphatique"
+      },
+      "ugs": {
+        "name": "Système urogénital",
+        "description": "Système urogénital"
+      },
+      "ns": {
+        "name": "Système nerveux",
+        "description": "Système nerveux"
+      },
+      "cvs": {
+        "name": "Système cardiovasculaire",
+        "description": "Système cardiovasculaire"
+      },
+      "es": {
+        "name": "Système endocrinien",
+        "description": "Système endocrinien"
+      },
+      "gi": {
+        "name": "Système gastro-intestinal",
+        "description": "Système gastro-intestinal"
+      }
+    }
+  },
+  "calendar": {
+    "title": "Calendrier universitaire",
+    "subtitle": "Planifiez votre emploi du temps académique et les dates importantes",
+    "academicCalendar": "Calendrier Académique 2025-2026",
+    "quickDate": "Date rapide",
+    "previousMonth": "Mois précédent",
+    "nextMonth": "Mois suivant",
+    "today": "Aujourd'hui",
+    "months": {
+      "january": "Janvier",
+      "february": "Février",
+      "march": "Mars",
+      "april": "Avril",
+      "may": "Mai",
+      "june": "Juin",
+      "july": "Juillet",
+      "august": "Août",
+      "september": "Septembre",
+      "october": "Octobre",
+      "november": "Novembre",
+      "december": "Décembre"
+    },
+    "days": {
+      "sunday": "Dim",
+      "monday": "Lun",
+      "tuesday": "Mar",
+      "wednesday": "Mer",
+      "thursday": "Jeu",
+      "friday": "Ven",
+      "saturday": "Sam"
+    }
+  },
+  "connect": {
+    "title": "Restez connecté",
+    "subtitle": "Connectez-vous avec vos camarades étudiants et obtenez du soutien",
+    "whatsappGroup": "Groupe d'étude WhatsApp",
+    "whatsappDescription": "Rejoignez notre groupe d'étude actif pour les discussions, le partage de notes et le soutien mutuel",
+    "joinGroup": "Rejoindre le groupe",
+    "emailSupport": "Support par email",
+    "emailDescription": "Contactez le support académique pour les demandes officielles et l'assistance",
+    "sendEmail": "Envoyer un email",
+    "instagram": "Instagram",
+    "instagramDescription": "Suivez-nous pour les mises à jour, la vie étudiante et le contenu exclusif",
+    "followUs": "Nous suivre"
+  },
+  "accessibility": {
+    "toggleMobileMenu": "Basculer le menu mobile",
+    "quickAccessToEvents": "Accès rapide aux événements",
+    "quickAccessToWhatsApp": "Accès rapide à WhatsApp"
+  }
+}

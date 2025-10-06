@@ -1,0 +1,172 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "search": "بحث",
+    "close": "إغلاق"
+  },
+  "navigation": {
+    "events": "الأحداث",
+    "subjects": "المواد",
+    "calendar": "التقويم",
+    "connect": "التواصل",
+    "home": "الرئيسية",
+    "menu": "القائمة"
+  },
+  "header": {
+    "title": "KMSAU",
+    "fullTitle": "طلاب الطب الكويتيون في جامعة الفيصل - الرياض"
+  },
+  "events": {
+    "title": "الأحداث القادمة",
+    "subtitle": "ابق على اطلاع بالمحاضرات والامتحانات وورش العمل والندوات",
+    "noEvents": "لا توجد أحداث قادمة",
+    "eventDetails": "تفاصيل الحدث",
+    "types": {
+      "lecture": "محاضرة",
+      "exam": "امتحان",
+      "workshop": "ورشة عمل",
+      "seminar": "ندوة"
+    },
+    "fields": {
+      "date": "التاريخ",
+      "time": "الوقت",
+      "location": "المكان",
+      "description": "الوصف"
+    }
+  },
+  "subjects": {
+    "title": "المواد الطبية",
+    "subtitle": "نظم مواد دراستك حسب السنة والمادة",
+    "selectYear": "اختر سنة الدراسة",
+    "year": "السنة {{year}}",
+    "credits": "{{count}} وحدة دراسية",
+    "credits_plural": "{{count}} وحدة دراسية",
+    "weeks": "{{count}} أسبوع",
+    "weeks_plural": "{{count}} أسبوع",
+    "studyResources": "مصادر الدراسة",
+    "lectureNotes": "ملاحظات المحاضرات",
+    "textbookReferences": "مراجع الكتب",
+    "examSchedule": "جدول الامتحانات",
+    "subjects": {
+      "histology": {
+        "name": "علم الأنسجة",
+        "description": "دراسة الأنسجة وتركيبها"
+      },
+      "biochemistry": {
+        "name": "الكيمياء الحيوية",
+        "description": "العمليات الكيميائية في الكائنات الحية"
+      },
+      "anatomy": {
+        "name": "علم التشريح",
+        "description": "تركيب جسم الإنسان"
+      },
+      "physiology": {
+        "name": "علم وظائف الأعضاء",
+        "description": "وظائف الأنظمة الحية"
+      },
+      "pharmacology": {
+        "name": "علم الأدوية",
+        "description": "تأثيرات الأدوية وتفاعلاتها"
+      },
+      "microbiology": {
+        "name": "علم الأحياء الدقيقة",
+        "description": "دراسة الكائنات الدقيقة"
+      },
+      "genetics": {
+        "name": "علم الوراثة",
+        "description": "الوراثة والتنوع الجيني"
+      },
+      "pathology": {
+        "name": "علم الأمراض",
+        "description": "آليات الأمراض والتشخيص"
+      },
+      "mss": {
+        "name": "الجهاز العضلي الهيكلي",
+        "description": "الجهاز العضلي الهيكلي"
+      },
+      "rs": {
+        "name": "الجهاز التنفسي",
+        "description": "الجهاز التنفسي"
+      },
+      "hls": {
+        "name": "أمراض الدم والجهاز اللمفاوي",
+        "description": "أمراض الدم والجهاز اللمفاوي"
+      },
+      "ugs": {
+        "name": "الجهاز البولي التناسلي",
+        "description": "الجهاز البولي التناسلي"
+      },
+      "ns": {
+        "name": "الجهاز العصبي",
+        "description": "الجهاز العصبي"
+      },
+      "cvs": {
+        "name": "جهاز القلب والأوعية الدموية",
+        "description": "جهاز القلب والأوعية الدموية"
+      },
+      "es": {
+        "name": "جهاز الغدد الصماء",
+        "description": "جهاز الغدد الصماء"
+      },
+      "gi": {
+        "name": "الجهاز الهضمي",
+        "description": "الجهاز الهضمي"
+      }
+    }
+  },
+  "calendar": {
+    "title": "تقويم الجامعة",
+    "subtitle": "خطط جدولك الأكاديمي والتواريخ المهمة",
+    "academicCalendar": "التقويم الأكاديمي 2025-2026",
+    "quickDate": "تاريخ سريع",
+    "previousMonth": "الشهر السابق",
+    "nextMonth": "الشهر التالي",
+    "today": "اليوم",
+    "months": {
+      "january": "يناير",
+      "february": "فبراير",
+      "march": "مارس",
+      "april": "أبريل",
+      "may": "مايو",
+      "june": "يونيو",
+      "july": "يوليو",
+      "august": "أغسطس",
+      "september": "سبتمبر",
+      "october": "أكتوبر",
+      "november": "نوفمبر",
+      "december": "ديسمبر"
+    },
+    "days": {
+      "sunday": "الأحد",
+      "monday": "الاثنين",
+      "tuesday": "الثلاثاء",
+      "wednesday": "الأربعاء",
+      "thursday": "الخميس",
+      "friday": "الجمعة",
+      "saturday": "السبت"
+    }
+  },
+  "connect": {
+    "title": "ابق على تواصل",
+    "subtitle": "تواصل مع زملائك الطلاب واحصل على الدعم",
+    "whatsappGroup": "مجموعة واتساب للدراسة",
+    "whatsappDescription": "انضم إلى مجموعة الدراسة النشطة للمناقشات ومشاركة الملاحظات والدعم المتبادل",
+    "joinGroup": "انضم للمجموعة",
+    "emailSupport": "دعم البريد الإلكتروني",
+    "emailDescription": "اتصل بالدعم الأكاديمي للاستفسارات والمساعدة الرسمية",
+    "sendEmail": "إرسال بريد إلكتروني",
+    "instagram": "إنستغرام",
+    "instagramDescription": "تابعنا للحصول على التحديثات وحياة الطلاب والمحتوى الخاص",
+    "followUs": "تابعنا"
+  },
+  "accessibility": {
+    "toggleMobileMenu": "تبديل قائمة الهاتف المحمول",
+    "quickAccessToEvents": "وصول سريع للأحداث",
+    "quickAccessToWhatsApp": "وصول سريع لواتساب"
+  }
+}
